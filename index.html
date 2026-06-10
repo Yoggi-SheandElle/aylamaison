@@ -128,6 +128,60 @@
     }
   </style>
   <link rel="stylesheet" href="/css/smart-features.css">
+
+  <meta property="og:site_name" content="AYLA Maison">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://aylamaison.com/#org",
+        "name": "AYLA Maison",
+        "url": "https://aylamaison.com/",
+        "description": "Luxury minimalist jewelry from Casablanca, Morocco. Handcrafted fine jewelry across three collections.",
+        "slogan": "Esprit d'Elegance",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Casablanca",
+          "addressCountry": "MA"
+        },
+        "areaServed": ["MA", "Worldwide"]
+      },
+      {
+        "@type": "JewelryStore",
+        "@id": "https://aylamaison.com/#store",
+        "name": "AYLA Maison",
+        "url": "https://aylamaison.com/",
+        "description": "Fine minimalist jewelry maison from Casablanca offering three signature collections: Luna, Sahara and Noor.",
+        "parentOrganization": { "@id": "https://aylamaison.com/#org" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Casablanca",
+          "addressCountry": "MA"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "AYLA Maison Collections",
+          "itemListElement": [
+            { "@type": "OfferCatalog", "name": "Luna" },
+            { "@type": "OfferCatalog", "name": "Sahara" },
+            { "@type": "OfferCatalog", "name": "Noor" }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://aylamaison.com/#website",
+        "url": "https://aylamaison.com/",
+        "name": "AYLA Maison",
+        "publisher": { "@id": "https://aylamaison.com/#org" },
+        "inLanguage": "en"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
